@@ -1,0 +1,57 @@
+group_type,group,metro,n,claims_24_7,claims_24_7_pct,human_promise,answering_service,ai_receptionist,hours_listed,hours_readable,closes_by_6pm,closes_by_6pm_pct,software_named,hiring_phone_role,read_on,license
+all,All readable websites,,7749,2465,32%,280,26,2,1949,1682,1308,78%,473,55,2026-10-29,CC-BY-4.0
+trade,HVAC,,1933,664,34%,65,9,1,566,499,371,74%,219,25,2026-10-29,CC-BY-4.0
+trade,Plumbing,,1643,736,45%,84,9,0,384,306,235,77%,150,14,2026-10-29,CC-BY-4.0
+trade,Electrical,,1429,348,24%,29,4,0,299,257,230,89%,52,5,2026-10-29,CC-BY-4.0
+trade,Roofing,,1309,212,16%,33,0,0,354,319,267,84%,7,2,2026-10-29,CC-BY-4.0
+trade,Restoration,,454,290,64%,31,3,0,56,48,38,79%,4,0,2026-10-29,CC-BY-4.0
+trade,Pest control,,371,46,12%,17,0,0,123,104,92,88%,2,7,2026-10-29,CC-BY-4.0
+trade,Garage door,,286,123,43%,10,0,1,90,81,35,43%,25,2,2026-10-29,CC-BY-4.0
+trade,Appliance repair,,219,44,20%,10,1,0,61,54,27,50%,14,0,2026-10-29,CC-BY-4.0
+metro,Los Angeles,,2387,728,30%,83,7,1,557,488,383,78%,108,14,2026-10-29,CC-BY-4.0
+metro,San Diego,,930,284,31%,36,2,0,212,185,135,73%,55,9,2026-10-29,CC-BY-4.0
+metro,Dallas-Fort Worth,,829,286,34%,28,3,0,238,196,135,69%,65,8,2026-10-29,CC-BY-4.0
+metro,Inland Empire (CA),,817,255,31%,30,0,0,195,171,140,82%,49,5,2026-10-29,CC-BY-4.0
+metro,Orange County (CA),,635,223,35%,28,4,0,149,126,95,75%,51,4,2026-10-29,CC-BY-4.0
+metro,Central Connecticut,,504,178,35%,15,4,1,131,111,102,92%,19,5,2026-10-29,CC-BY-4.0
+metro,Austin,,434,116,27%,19,0,0,123,110,85,77%,36,3,2026-10-29,CC-BY-4.0
+metro,East Bay (CA),,326,93,29%,7,3,0,88,80,72,90%,17,0,2026-10-29,CC-BY-4.0
+metro,Pittsburgh,,299,101,34%,11,0,0,75,64,55,86%,17,2,2026-10-29,CC-BY-4.0
+metro,Ventura County (CA),,253,77,30%,11,2,0,67,57,42,74%,15,1,2026-10-29,CC-BY-4.0
+metro,Houston,,228,87,38%,6,1,0,75,57,34,60%,21,3,2026-10-29,CC-BY-4.0
+trade_x_metro,Restoration,Los Angeles,155,98,63%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,HVAC,Pittsburgh,101,49,49%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Plumbing,Los Angeles,560,270,48%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,HVAC,Central Connecticut,132,63,48%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Plumbing,San Diego,220,104,47%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Plumbing,Inland Empire (CA),189,89,47%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Plumbing,Orange County (CA),147,68,46%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,HVAC,Dallas-Fort Worth,425,164,39%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,HVAC,Austin,112,43,38%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Garage door,Los Angeles,133,51,38%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,HVAC,Orange County (CA),139,48,35%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,HVAC,Inland Empire (CA),188,60,32%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Electrical,Central Connecticut,131,38,29%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Electrical,Orange County (CA),110,31,28%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Electrical,Dallas-Fort Worth,199,56,28%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,HVAC,Los Angeles,467,125,27%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Electrical,Inland Empire (CA),138,32,23%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Roofing,Central Connecticut,134,31,23%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Electrical,Los Angeles,390,88,23%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Appliance repair,Los Angeles,119,26,22%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,HVAC,San Diego,141,29,21%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Electrical,San Diego,147,30,20%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Roofing,Dallas-Fort Worth,117,23,20%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Roofing,Inland Empire (CA),109,20,18%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Roofing,San Diego,106,16,15%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Pest control,Los Angeles,167,23,14%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Roofing,Austin,145,19,13%,,,,,,,,,,2026-10-29,CC-BY-4.0
+trade_x_metro,Roofing,Los Angeles,367,46,13%,,,,,,,,,,2026-10-29,CC-BY-4.0
+software_named,ServiceTitan,All metros,7749,,,,,,,,,,212,,2026-10-29,CC-BY-4.0
+software_named,Housecall Pro,All metros,7749,,,,,,,,,,209,,2026-10-29,CC-BY-4.0
+software_named,Jobber,All metros,7749,,,,,,,,,,29,,2026-10-29,CC-BY-4.0
+software_named,Workiz,All metros,7749,,,,,,,,,,12,,2026-10-29,CC-BY-4.0
+software_named,Service Fusion,All metros,7749,,,,,,,,,,5,,2026-10-29,CC-BY-4.0
+software_named,Successware,All metros,7749,,,,,,,,,,3,,2026-10-29,CC-BY-4.0
+software_named,Kickserv,All metros,7749,,,,,,,,,,2,,2026-10-29,CC-BY-4.0
+software_named,Service Autopilot,All metros,7749,,,,,,,,,,1,,2026-10-29,CC-BY-4.0

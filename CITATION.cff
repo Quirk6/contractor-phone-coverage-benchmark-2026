@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset in articles, research, or benchmarks, please cite it as below."
+title: "2026 US Contractor Phone Coverage Benchmark (7,749 Websites Across 13 Metros)"
+authors:
+  - name: "OnCrew Research"
+    website: "https://oncrew.ai"
+date-released: "2026-10-29"
+version: "2026.12.05"
+license: "CC-BY-4.0"
+url: "https://oncrew.ai/resources/contractor-phone-coverage-study"
+repository-code: "https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026"
+keywords:
+  - home-services
+  - contractors
+  - hvac
+  - plumbing
+  - electrical
+  - roofing
+  - answering-service
+  - ai-receptionist
+  - phone-coverage
+  - open-dataset
