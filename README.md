@@ -2,13 +2,14 @@
 
 An open, aggregate benchmark dataset auditing **7,749 readable US home-service contractor websites** across **13 metropolitan areas** and **11 trades** on after-hours phone coverage, 24/7 availability claims, office closing times, answering-service disclosure, AI receptionist adoption, and field-service software footprints.
 
-Also includes the CC-BY-4.0 **60-question Contractor Emergency Triage Script standard** (`data/triage-scripts.json`) and links to the live **74-vendor Answering Service Pricing Index** (53 published-rate + 21 quote-only vendors; open GitHub mirror at [Quirk6/answering-service-pricing-index-2026](https://github.com/Quirk6/answering-service-pricing-index-2026)).
+Also includes the CC-BY-4.0 **60-question Contractor Emergency Triage Script standard** (`data/triage-scripts.json`) and links to the live **80-vendor Answering Service Pricing Index** (58 published-rate + 22 quote-only vendors; open GitHub mirror at [Quirk6/answering-service-pricing-index-2026](https://github.com/Quirk6/answering-service-pricing-index-2026)).
 
 - **Canonical Study & Press Kit:** [https://oncrew.ai/press](https://oncrew.ai/press)
 - **Full Study Breakdown:** [https://oncrew.ai/resources/contractor-phone-coverage-study](https://oncrew.ai/resources/contractor-phone-coverage-study)
 - **Live JSON API (Coverage Study):** `GET https://oncrew.ai/api/coverage-study.json`
 - **Live CSV Download (Coverage Study):** [https://oncrew.ai/data/contractor-phone-coverage-study-2026.csv](https://oncrew.ai/data/contractor-phone-coverage-study-2026.csv)
-- **Live Pricing Index (74 Vendors):** [https://oncrew.ai/answering-service-pricing-index](https://oncrew.ai/answering-service-pricing-index)
+- **Live Pricing Index (80 Vendors):** [https://oncrew.ai/answering-service-pricing-index](https://oncrew.ai/answering-service-pricing-index)
+- [Free 14-Trade Contractor Phone Audit (A-F Grade, Zero Login)](https://oncrew.ai/tools/phone-audit)
 - **Interactive Storm-Week Surge Bill Simulator:** [https://oncrew.ai/tools/storm-week-bill-simulator](https://oncrew.ai/tools/storm-week-bill-simulator)
 - **5-Test Answering Service Scorecard:** [https://oncrew.ai/tools/answering-service-scorecard](https://oncrew.ai/tools/answering-service-scorecard)
 - **License:** [CC-BY-4.0](./LICENSE) (free to analyze, quote, chart, and redistribute with attribution to OnCrew / `https://oncrew.ai/resources/contractor-phone-coverage-study`).
